@@ -1,0 +1,287 @@
+[
+  {
+    "ContainingType": "API.Presentation.Controllers.TrilhaController",
+    "Method": "PegarTodasAsTrilhas",
+    "RelativePath": "api/v1/trilhas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "x-api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Presentation.Controllers.TrilhaController",
+    "Method": "SalvarTrilha",
+    "RelativePath": "api/v1/trilhas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trilha",
+        "Type": "API.Presentation.Dto.Input.TrilhaInput",
+        "IsRequired": true
+      },
+      {
+        "Name": "x-api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Presentation.Controllers.TrilhaController",
+    "Method": "PegarTrilha",
+    "RelativePath": "api/v1/trilhas/{IdTrilha}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdTrilha",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "x-api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Presentation.Controllers.TrilhaController",
+    "Method": "UpdateTrilha",
+    "RelativePath": "api/v1/trilhas/{IdTrilha}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdTrilha",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "trilha",
+        "Type": "API.Presentation.Dto.Input.TrilhaInput",
+        "IsRequired": true
+      },
+      {
+        "Name": "x-api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Presentation.Controllers.TrilhaController",
+    "Method": "DeleteTrilha",
+    "RelativePath": "api/v1/trilhas/{IdTrilha}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdTrilha",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "x-api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Presentation.Controllers.ConteudoTrilhaController",
+    "Method": "PegarTodasOsConteudosDaTrilha",
+    "RelativePath": "api/v1/trilhas/{IdTrilha}/conteudo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdTrilha",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "x-api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Presentation.Controllers.ConteudoTrilhaController",
+    "Method": "SalvarConteudoDaTrilha",
+    "RelativePath": "api/v1/trilhas/{IdTrilha}/conteudo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "conteudoTrilha",
+        "Type": "API.Presentation.Dto.Input.ConteudoTrilhaInput",
+        "IsRequired": true
+      },
+      {
+        "Name": "IdTrilha",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "x-api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Presentation.Controllers.ConteudoTrilhaController",
+    "Method": "PegarConteudoDaTrilha",
+    "RelativePath": "api/v1/trilhas/{IdTrilha}/conteudo/{IdConteudo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdConteudo",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "IdTrilha",
+        "Type": "",
+        "IsRequired": true
+      },
+      {
+        "Name": "x-api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Presentation.Controllers.ConteudoTrilhaController",
+    "Method": "AtualizarConteudoDaTrilha",
+    "RelativePath": "api/v1/trilhas/{IdTrilha}/conteudo/{IdConteudo}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdConteudo",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "conteudoTrilha",
+        "Type": "API.Presentation.Dto.Input.ConteudoTrilhaInput",
+        "IsRequired": true
+      },
+      {
+        "Name": "IdTrilha",
+        "Type": "",
+        "IsRequired": true
+      },
+      {
+        "Name": "x-api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Presentation.Controllers.ConteudoTrilhaController",
+    "Method": "DeletarConteudoDaTrilha",
+    "RelativePath": "api/v1/trilhas/{IdTrilha}/conteudo/{IdConteudo}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdTrilha",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "IdConteudo",
+        "Type": "",
+        "IsRequired": true
+      },
+      {
+        "Name": "x-api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "api-version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
